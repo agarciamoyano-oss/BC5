@@ -3,6 +3,11 @@ __pycache__/
 *.py[codz]
 *$py.class
 
+.streamlit/secrets.toml
+__pycache__/
+*.pyc
+
+
 # C extensions
 *.so
 
