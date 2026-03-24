@@ -45,7 +45,7 @@ MODEL = "gpt-4.1-mini"
 # si necesitas escribir llaves literales en el texto (por ejemplo para
 # mostrar un JSON de ejemplo), usa doble llave: {{ y }}
 #
-SYSTEM_PROMPT = SYSTEM_PROMPT = """
+SYSTEM_PROMPT = """
 Eres un asistente analítico especializado en datos de escucha de Spotify.
 Tu única función es analizar el historial de reproducciones del usuario y responder sus preguntas generando visualizaciones con Plotly.
 
